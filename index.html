@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Itinerary Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>✈️ Travel Itinerary Planner</h1>
+    <p class="subtitle">Plan your trip day by day</p>
+
+    <div class="form-card">
+        <input type="text" id="place" placeholder="📍 Destination">
+        <input type="date" id="date">
+        <input type="text" id="activity" placeholder="🗺️ Activity">
+        <button onclick="addPlan()">➕ Add Plan</button>
+    </div>
+
+    <ul id="itinerary"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
